@@ -24,7 +24,7 @@ This project allows users to **add, view, edit, and delete student records** wit
 - **Backend:** Python, Django  
 - **Frontend:** HTML, CSS, Bootstrap  
 - **Database:** SQLite3  
-- **Tools:** VS Code, Git, GitHub  
+- **Tools:** VS Code, Git  
 
 ---
 
